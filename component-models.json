@@ -2343,5 +2343,9 @@
         "value": ""
       }
     ]
+  },
+  {
+    "id": "catalog-menu",
+    "fields": []
   }
 ]
